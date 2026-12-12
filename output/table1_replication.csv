@@ -1,0 +1,10 @@
+Outcome,Complied with contract,Max. accuracy,Balanced accuracy,Baler,Seeder
+Standard PES,0.085,0.020,0.008,-0.010,-0.020
+Standard PES (se),(0.015),(0.030),(0.042),(0.037),(0.023)
+Upfront PES,0.183,0.077,0.115,0.096,0.013
+Up-front PES (se),(0.020),(0.032),(0.042),(0.039),(0.026)
+p-value: standard PES = up-front PES,0.000,0.071,0.008,0.014,0.157
+Control mean,0.000,0.091,0.202,0.199,0.102
+Standard PES mean,0.084,0.098,0.198,0.171,0.087
+Up-front PES mean,0.185,0.161,0.313,0.295,0.112
+Observations,1668,1664,1664,1387,1387
